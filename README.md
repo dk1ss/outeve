@@ -4,6 +4,12 @@
 
 Built solo in spring 2026 as a startup prototype: React Native (Expo), Supabase and Stripe. The project is no longer active; this repository is kept as a portfolio piece.
 
+| Discover | Event page | Search & filter | Ticket |
+|---|---|---|---|
+| ![Discover](docs/screenshots/discover.jpg) | ![Event page](docs/screenshots/event.jpg) | ![Search and filter](docs/screenshots/filter.jpg) | ![Ticket with QR code](docs/screenshots/ticket.jpg) |
+
+*Screenshots from the web build with demo data (fictional clubs and events). The live backend is no longer running.*
+
 ## What it does
 
 - **Discover:** a Spotify-style feed with an auto-swiping carousel of featured events and horizontal rows (Most Saved, New, Tonight, This Week, 16+), each with a "See all" grid view.
