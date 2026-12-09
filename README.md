@@ -37,7 +37,7 @@ app/
   category/[type].tsx    "See all" grid per discovery category
   checkout.tsx           Order creation and Stripe hand-off
   success.tsx            Payment confirmation and ticket issuing
-components/              EventCard, Button, Card
+components/              EventCard
 lib/                     Supabase client, theme tokens, saved-events context, helpers
 supabase/
   schema.sql             Tables, RLS policies, housekeeping function
